@@ -22,7 +22,7 @@ WoW: Forever, interface `16001`.
 3. Enable **Daylight Names** at the character select screen.
 4. `/reload`.
 
-`/dui` opens Daylight UI's options. Under **Valixx's**, open **Names**.
+`/dui` opens Daylight UI's options. From API 1.30, open **Names** in that addon's own section under Plugins. On API 1.29 it sits under **Valixx's**.
 
 ## Styles
 
@@ -62,7 +62,7 @@ There is no slash command. The rest is in Daylight UI's options.
 
 Daylight Names ergänzt Daylight UIs Namensstil um Abbreviated und um Schnitte auf 4, 10 oder 15 Zeichen. Ein geheimer Name bleibt ganz. Der Titel eines NSC bleibt in seiner eigenen Zeile.
 
-Die Optionen liegen in den Daylight-UI-Einstellungen unter **Valixx's**, Seite **Names**. Dieselben Stile stehen auch in den vorhandenen Name-style-Menüs. **Shorten long names** ist Daylights eigener Schalter: aus hier ist aus dort.
+Ab API 1.30 liegen die Optionen in den Daylight-UI-Einstellungen unter **Names**, in der eigenen Sektion unter Plugins. Auf API 1.29 liegen sie unter **Valixx's**, Seite **Names**. Dieselben Stile stehen auch in den vorhandenen Name-style-Menüs. **Shorten long names** ist Daylights eigener Schalter: aus hier ist aus dort.
 
 ## License
 
