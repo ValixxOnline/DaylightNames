@@ -3,7 +3,7 @@
 ## Notes: Adds Abbreviated and character counts to Daylight UI's name style.
 ## Notes-deDE: Ergänzt Daylight UIs Namensstil um Abbreviated und Zeichenlimits.
 ## Author: Valixx
-## Version: 1.1.1
+## Version: 1.1.2
 ## Dependencies: DaylightUI
 ## OptionalDeps: DaylightUI_UnitFrames, DaylightUI_Nameplates, DaylightUI_Tooltip, DaylightUI_InfoPanel, DaylightUI_Skins
 ## Category: Valixx's
