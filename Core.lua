@@ -249,6 +249,7 @@ end
 local pluginSpec = {
     needs = { 1, 3 },
     icon = ICON,
+    title = "Valixx's Names",
     short = "Names",
     blurb = "Abbreviated names, and names cut to 4, 10 or 15 characters.",
 }
