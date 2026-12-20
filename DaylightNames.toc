@@ -9,7 +9,9 @@
 ## Category: Valixx's
 ## Group: DaylightNames
 ## IconTexture: Interface\AddOns\DaylightNames\Media\icon.png
+## SavedVariables: ValixxHubDB
 ## X-Valixx-Hub: 1
 
 Hub.lua
 Core.lua
+Welcome.lua
