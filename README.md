@@ -56,7 +56,7 @@ Tooltips, the threat meter, the character window, inspect, and loot rolls. Each 
 
 ## Slash
 
-`/valixx` opens the welcome window: which of these plugins are installed, their versions, settings, and links. The rest is in Daylight UI's options.
+`/valixx` opens the welcome window: which of these plugins are installed, their versions, settings, and links. `/valixx news` opens What's new. The rest is in Daylight UI's options.
 
 ## Deutsch
 

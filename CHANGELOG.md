@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.5
+
+- After an update, What's new shows the changelog and a page for each installed plugin. `/valixx news` opens it again.
+
 ## 1.1.4
 
 - A welcome window lists Names, Polestar, BFC, and QoL, with install state, version, settings, and a copy link. `/valixx` opens it again.
